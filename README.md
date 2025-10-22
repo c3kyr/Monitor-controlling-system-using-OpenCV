@@ -198,7 +198,8 @@ Note: Use Python version: 3.8.5
 # Collaborators
   | |  |  |  |  |
   | ------------- | ------------- | ------------- | ------------- | ------------- |
-  | Viral Doshi | [GitHub](https://github.com/Viral-Doshi) | Email | [LinkedIn](https://www.linkedin.com/in/viral-doshi-5a7737190/) | Instagram |
-  | K.Yukthesh Reddy | [Github]([https://github.com/xenon-19](https://github.com/c3kyr?tab=repositories)) | [Email](konda23100@iiitnr.edu.in) |
- 
+  | Viral Doshi | [GitHub](https://github.com/Viral-Doshi) | Email | [LinkedIn](https://www.linkedin.com/in/viral-doshi-5a7737190/)
+  | K.Yukthesh Reddy | [Github]((https://github.com/c3kyr?tab=repositories)) | [Email](konda23100@iiitnr.edu.in) |
+  | K.jayadeep | [Github](https://github.com/KJayadeep) | [Email](kundrapu23100@iiitnr.edu.in) |
+  
   
